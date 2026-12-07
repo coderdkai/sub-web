@@ -44,6 +44,15 @@ const normalizeRemoteGroup = (group) => {
 
 const DEFAULT_REMOTE_CONFIGS = [
   {
+    label: "Personal",
+    options: [
+      {
+        label: "Antigravity(仅反重力代理，其余直连)",
+        value: "https://raw.githubusercontent.com/coderdkai/ruleset/master/templates/subconverter-antigravity.ini"
+      }
+    ]
+  },
+  {
     label: "universal",
     options: [
       {
